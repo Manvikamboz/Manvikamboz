@@ -156,7 +156,7 @@ My latest public pull requests, updated automatically:
 <!--START_SECTION:contributions-->
 ### 📦 `google/clusterfuzz`
 
-- ![Open](https://img.shields.io/badge/Open-2EA44F?style=flat-square&logo=github&logoColor=white) [**#5539** Fix issue redirector acl](https://github.com/google/clusterfuzz/pull/5539)
+- ![Closed](https://img.shields.io/badge/Closed-D1242F?style=flat-square&logo=github&logoColor=white) [**#5539** Fix issue redirector acl](https://github.com/google/clusterfuzz/pull/5539)
 
 - ![Closed](https://img.shields.io/badge/Closed-D1242F?style=flat-square&logo=github&logoColor=white) [**#5320** Fix security-sensitive testcase enumeration in issue redirector by en…](https://github.com/google/clusterfuzz/pull/5320)
   - **Resolves:** [#5319](https://github.com/google/clusterfuzz/issues/5319) /issue/<testcase_id> redirector omits the testcase access check, disclosing the existence and restricted bug URL of security-sensitive testcases
